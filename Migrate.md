@@ -3,7 +3,7 @@
 Currently using Laravel Valet or WeProvide's Valet+ fork? Follow the steps below to prepare your machine to use Jale.
 
 ## Valet
-Removing Valet takes only a few steps. We use the same binaries as Valet but since we want a clean installation to prevent issues with conflicting configurations, we still remove them.
+Removing Valet takes only a few steps. We use the same binaries as Valet but since we want a clean installation to prevent issues with conflicting configurations, we still remove them, except for MySQL. In order to preserve your databases. But it is *important* to select the same MySQL version in the Jale installation. Otherwise your databases might get corrupted.
 
 ```
 valet uninstall
