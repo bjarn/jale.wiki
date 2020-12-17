@@ -6,7 +6,7 @@ Currently using Laravel Valet or WeProvide's Valet+ fork? Follow the steps below
 Removing Valet takes only a few steps. We use the same binaries as Valet but since we want a clean installation to prevent issues with conflicting configurations, we still remove them, except for MySQL. In order to preserve your databases. But it is *important* to select the same MySQL version in the Jale installation. Otherwise your databases might get corrupted.
 
 ```
-valet uninstall
+valet uninstall --force
 composer global remove laravel/valet
 sudo rm /usr/local/bin/valet
 rm -r ~/.valet
