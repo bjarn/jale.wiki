@@ -27,7 +27,7 @@ sudo rm -rf /usr/local/Cellar/php*
 sudo rm -rf /etc/resolver/test
 ```
 
-And you're done! Install Jale by doing `npm i -g jale` and then `jale install`.
+And you're done! Install Jale by following the [Getting Started](https://github.com/bjarn/jale/wiki/Getting-started) guide.
 
 ## Valet+
 // Coming soon.
